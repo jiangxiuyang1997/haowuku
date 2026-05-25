@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 好物库 — 电商物品统计
 
-## Getting Started
+跟踪有潜力的电商商品：同一商品可挂多个平台，**共用目标买入/卖出价**，各平台分开记价。
 
-First, run the development server:
+## 功能
+
+- 多平台链接（淘宝 / 京东 / 拼多多 / 唯品会等）
+- **商品主图**本地上传（JPG/PNG/WebP，≤2MB）
+- 手动记价与分平台价格曲线
+- 共用目标价 + 各平台独立价格信号
+- 仪表盘：待查价、买入信号
+
+## 启动
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+浏览器打开 http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+数据保存在 `data/haowuku.db`。
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 使用建议
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. 添加商品，可上传主图，填写共用目标价，并添加各平台链接
+2. 在详情页切换平台 Tab，分别记价
+3. 根据买入信号决定在哪个平台下单
